@@ -5,3 +5,4 @@ My top 5 learnings
 3. Git Basics
 4. Git Branching
 5. Git Merging
+6. GitHub Pull Requests
